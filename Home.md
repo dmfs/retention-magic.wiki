@@ -16,4 +16,4 @@ This can be done per instance. So if you have multiple instances of the same fra
 
 This initializes the annotated field with the value of an extra (in case of an activity) or the argument (in case of a fragment) of the same key. That happens when the activity or fragment are created for the first time (i.e. without saved instance state). but not when it's recreated with a saved instance state (i.e. when the device is rotated).
 
-Let me know if you have any other questions. Or check out our task app or color picker. You can find more examples in there.
+Check out our [task app](https://github.com/dmfs/tasks) or [color picker](https://github.com/dmfs/color-picker). You can find more examples in there.
